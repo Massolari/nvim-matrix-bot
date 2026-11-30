@@ -691,6 +691,7 @@ CWood-sdf/pineapple - https://github.com/CWood-sdf/pineapple - Install any color
 LmanTW/themify.nvim - https://github.com/LmanTW/themify.nvim/tree/main - A lightweight colorscheme manager and switcher inspired by Themery.nvim and Lazy.nvim.
 nishu-murmu/ThemeSwitch.nvim - https://github.com/nishu-murmu/ThemeSwitch.nvim - Light weight color scheme switcher.
 Erl-koenig/theme-hub.nvim - https://github.com/Erl-koenig/theme-hub.nvim - Manage and install colorschemes via telescope-pickers.
+Christian-SC26/rex-theme.nvim - https://github.com/Christian-SC26/rex-theme.nvim - Two-way colorscheme sync with the Rex terminal on macOS, with separate dark and light themes and every Rex theme available as a colorscheme.
 Bekaboo/deadcolumn.nvim - https://github.com/Bekaboo/deadcolumn.nvim - Shows your colorcolumn dynamically.
 ecthelionvi/NeoColumn.nvim - https://github.com/ecthelionvi/NeoColumn.nvim - Toggleable colorcolumn highlighting specific characters.
 m4xshen/smartcolumn.nvim - https://github.com/m4xshen/smartcolumn.nvim - Hide your colorcolumn when unneeded.
@@ -704,7 +705,6 @@ OXY2DEV/bars.nvim - https://github.com/OXY2DEV/bars.nvim - A starting point/guid
 zaakiy/line-justice.nvim - https://github.com/zaakiy/line-justice.nvim - Shows both absolute and relative line numbers simultaneously.
 nvim-mini/mini.nvim#mini.statuscolumn - https://github.com/nvim-mini/mini.nvim/blob/main/readmes/mini-statuscolumn.md - Module of `mini.nvim` for statuscolumn. Fast and improved defaults, fully customizable content, automatic dimming inside inactive windows.
 olivgr/winbarbuf.nvim - https://github.com/olivgr/winbarbuf.nvim - Clickable buffer list in the winbar.
-NTBBloodbath/galaxyline.nvim - https://github.com/NTBBloodbath/galaxyline.nvim - A light-weight and super fast statusline plugin written in Lua.
 tjdevries/express_line.nvim - https://github.com/tjdevries/express_line.nvim - Supports co-routines, functions and jobs.
 sontungexpt/witch-line - https://github.com/sontungexpt/witch-line - A blazing fast statusline based on reference concept.
 nvim-lualine/lualine.nvim - https://github.com/nvim-lualine/lualine.nvim - Easily configurable, blazingly fast statusline.
@@ -1414,6 +1414,7 @@ jerrywang1981/keystroke.nvim - https://github.com/jerrywang1981/keystroke.nvim -
 cxwx/keywound.nvim - https://github.com/cxwx/keysound.nvim - Play a sound on each keystroke, supports customizable sounds.
 letieu/jira.nvim - https://github.com/letieu/jira.nvim - Manage Jira tasks with a beautiful UI.
 m4xshen/hardtime.nvim - https://github.com/m4xshen/hardtime.nvim - Helping you establish good command workflow and habit.
+monroedean/vimcoach - https://github.com/monroedean/vimcoach - Buffer-aware Vim motion and editing coach.
 saxon1964/neovim-tips - https://github.com/saxon1964/neovim-tips - Provides hundreds of built-in tips, tricks and shortcuts, with a custom picker interface and the ability to add your own tips.
 ecthelionvi/NeoComposer.nvim - https://github.com/ecthelionvi/NeoComposer.nvim - Simplify macro management, enhance productivity, and create harmonious workflows.
 yagiziskirik/AirSupport.nvim - https://github.com/yagiziskirik/AirSupport.nvim - Searchable reminder window for your custom shortcuts and commands.
