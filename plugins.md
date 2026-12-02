@@ -433,6 +433,7 @@ A7Lavinraj/fyler.nvim - https://github.com/A7Lavinraj/fyler.nvim - File manager 
 adriancmiranda/glimpse.nvim - https://github.com/adriancmiranda/glimpse.nvim - Fast multi-format file previewer with inline kitty graphics support, external pane previews, and integrations for file explorers and pickers.
 ingur/fzf-oil.nvim - https://github.com/ingur/fzf-oil.nvim - A tiny file browser with seamless toggling between fzf-lua and oil.nvim.
 Dev-Addict/FloatingFile.nvim - https://github.com/Dev-Addict/FloatingFile.nvim - Quickly preview any readable file in a centered floating window without replacing the current buffer.
+987poiuytrewq/direct.nvim - https://github.com/987poiuytrewq/direct.nvim - Edit directory listings as text, with inline trees, on-disk undo/redo and built-in Git integration.
 karnull/switchboard.nvim - https://github.com/karnull/switchboard.nvim - Define "run", "build", or any custom command/bind per language or project, then use the same keybinds everywhere.
 Abstract-IDE/penvim - https://github.com/Abstract-IDE/penvim - Project's root directory and documents Indentation detector with project based config loader.
 windwp/nvim-projectconfig - https://github.com/windwp/nvim-projectconfig - Load specific configs depending on the project directory.
@@ -1095,6 +1096,7 @@ chojs23/ec - https://github.com/chojs23/ec - A TUI native Git mergetool with 3 p
 harrisoncramer/GitLab.nvim - https://github.com/harrisoncramer/GitLab.nvim - Review pull requests and manage other GitLab resources.
 mm4cN/nvim-gitlab - https://github.com/mm4cN/nvim-gitlab - GitLab CI/CD integration for browsing and running pipelines, inspecting jobs and logs, retrying jobs, and downloading artifacts.
 ryutaro-asada/partial-diff.nvim - https://github.com/ryutaro-asada/partial-diff.nvim - Compare any two selected regions of code with character-level diff highlighting powered by VSCode's diff algorithm.
+gautambatra/perforated.nvim - https://github.com/gautambatra/perforated.nvim - Perforce integration that provides most `p4` actions and `P4V`-like features such as diffing and time-lapse views.
 pwntester/octo.nvim - https://github.com/pwntester/octo.nvim - Work with GitHub issues and PRs.
 ldelossa/gh.nvim - https://github.com/ldelossa/gh.nvim - A fully featured GitHub integration for performing code reviews.
 topaxi/pipeline.nvim - https://github.com/topaxi/pipeline.nvim - View and dispatch GitHub Actions workflow and GitLab CI pipeline runs.
