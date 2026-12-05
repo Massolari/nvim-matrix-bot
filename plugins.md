@@ -80,6 +80,7 @@ chojs23/ts-bridge - https://github.com/chojs23/ts-bridge - TypeScript language s
 akioweh/lsp-document-highlight.nvim - https://github.com/akioweh/lsp-document-highlight.nvim - Instantaneous LSP symbol reference highlighting under the cursor.
 nemanjamalesija/ts-expand-hover.nvim - https://github.com/nemanjamalesija/ts-expand-hover.nvim - Progressively expand and collapse TypeScript type aliases inside the hover float.
 mason-org/mason.nvim - https://github.com/mason-org/mason.nvim - Easily install and manage LSP servers, DAP servers, linters, and formatters.
+sontungexpt/mason-scout - https://github.com/sontungexpt/mason-scout - Discover and get recommendations for Mason packages based on your development workflow.
 Senal-D-A-Gunaratna/swapson.nvim - https://github.com/Senal-D-A-Gunaratna/swapson.nvim - Monkeypatches `mason.nvim` to route `npm` and `pip` installs through `bun` and `uv`, speeding up LSP and tool installation.
 Crysthamus/nvim-file-operations - https://github.com/Crysthamus/nvim-file-operations - Add support for workspace file operations using built-in LSPs.
 antosha417/nvim-lsp-file-operations - https://github.com/antosha417/nvim-lsp-file-operations - File operations using built-in LSP support.
@@ -886,6 +887,7 @@ VidocqH/data-viewer.nvim - https://github.com/VidocqH/data-viewer.nvim - Provide
 theKnightsOfRohan/csvlens.nvim - https://github.com/theKnightsOfRohan/csvlens.nvim - A port of [YS-L/csvlens](https://github.com/YS-L/csvlens), for easy previewing of tabular data.
 emmanueltouzery/decisive.nvim - https://github.com/emmanueltouzery/decisive.nvim - View and edit CSV files with ease and speed.
 hat0uma/csvview.nvim - https://github.com/hat0uma/csvview.nvim - An asynchronous CSV/TSV table viewer with real-time updates, configurable comments and delimiters, and multiple display modes.
+ga2631/csvsql.nvim - https://github.com/ga2631/csvsql.nvim - Read-only, live-updating CSV/TSV table viewer with full SQL querying powered by DuckDB.
 josstei/whisk.nvim - https://github.com/josstei/whisk.nvim - Smooth, high‑performance motion and scrolling animations — 60fps fluid cursor moves, word jumps, and viewport scrolling, all in one.
 sphamba/smear-cursor.nvim - https://github.com/sphamba/smear-cursor.nvim - Animate the cursor with a smear effect in all terminals. Inspired by Neovide's animated cursor.
 nvim-mini/mini.nvim#mini.animate - https://github.com/nvim-mini/mini.nvim/blob/main/readmes/mini-animate.md - Module of `mini.nvim` to add out of the box animations for common built-in actions (cursor movement, scroll, resize, window open/close).
