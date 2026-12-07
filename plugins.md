@@ -299,6 +299,7 @@ kibi2/tirenvi.nvim - https://github.com/kibi2/tirenvi.nvim - Edit Markdown and C
 itsfernn/vimtex-follow - https://github.com/itsfernn/vimtex-follow - Adds a toggleable "follow mode", synchronizing your PDF viewer with your cursor position.
 ywsrock/nvim-md-preview - https://github.com/ywsrock/nvim-md-preview - Markdown preview in your browser with two-way cursor sync, Mermaid and KaTeX support, and PDF/DOCX/HTML/EPUB export.
 Kepler2024/iterm-preview.nvim - https://github.com/Kepler2024/iterm-preview.nvim - Route `markdown-preview.nvim` live previews into an iTerm2 browser split pane instead of an external browser window, with scroll sync.
+assetfeed/assetfeed.nvim - https://github.com/assetfeed/assetfeed.nvim - Check selected lines or a buffer for AI writing and mark the flagged paragraphs as diagnostics.
 potamides/pantran.nvim - https://github.com/potamides/pantran.nvim - Translate your text with an interactive translation window.
 niuiic/translate.nvim - https://github.com/niuiic/translate.nvim - Invoke any translation engine via shell command.
 tanloong/interlaced.nvim - https://github.com/tanloong/interlaced.nvim - Help align bilingual parallel texts.
@@ -323,7 +324,7 @@ LhKipp/nvim-nu - https://github.com/LhKipp/nvim-nu - Basic editor support for th
 desdic/agrolens.nvim - https://github.com/desdic/agrolens.nvim - Navigate via Tree-sitter nodes using Telescope or FZF.
 fei6409/log-highlight.nvim - https://github.com/fei6409/log-highlight.nvim - Generic log syntax highlighting and log filetype management support.
 MeanderingProgrammer/treesitter-modules.nvim - https://github.com/MeanderingProgrammer/treesitter-modules.nvim - Original modules from nvim-treesitter master branch.
-BibekBhusal0/tree-hierarchy.nvim - https://github.com/BibekBhusal0/tree-hierarchy.nvim - Edit text and nevigate based on Tree-sitter.
+BibekBhusal0/tree-hierarchy.nvim - https://github.com/BibekBhusal0/tree-hierarchy.nvim - Edit text and navigate based on Tree-sitter.
 Sang-it/fluoride - https://github.com/Sang-it/fluoride - A structural code editor. View, reorder, rename, and annotate code declarations from a floating window based on Tree-sitter.
 bird-chinese-community/BIRD.nvim - https://github.com/bird-chinese-community/BIRD.nvim - Syntax highlighting, automatic filetype detection, and filetype-specific editing support for BIRD 2 and BIRD 3 configuration files.
 L3MON4D3/LuaSnip - https://github.com/L3MON4D3/LuaSnip - A snippet engine written in Lua.
@@ -337,6 +338,7 @@ rafamadriz/friendly-snippets - https://github.com/rafamadriz/friendly-snippets -
 cvigilv/esqueleto.nvim - https://github.com/cvigilv/esqueleto.nvim - Simple templates to use when creating new files.
 chrisgrieser/nvim-scissors - https://github.com/chrisgrieser/nvim-scissors - Automagical editing and creation of snippets.
 guilherme-puida/tesoura.nvim - https://github.com/guilherme-puida/tesoura.nvim - A flexible snippet system using the native snippet API.
+jo4086/snippet-picker.nvim - https://github.com/jo4086/snippet-picker.nvim - Search and preview LuaSnip snippets with Snacks Picker, then expand or copy them.
 bfredl/nvim-miniyank - https://github.com/bfredl/nvim-miniyank - The killring-alike plugin with no default mappings.
 gennaro-tedesco/nvim-peekup - https://github.com/gennaro-tedesco/nvim-peekup - Dynamically interact with Vim registers.
 tversteeg/registers.nvim - https://codeberg.org/fosk/registers.nvim - Non-obtrusive minimal preview of Vim registers.
@@ -504,6 +506,7 @@ cxwx/shadowMyName.nvim - https://github.com/cxwx/shadowMyName.nvim - Redact sens
 - **_`[L/D]`_** - Has both "light" and "dark" variants.
 - **_`[Lua]`_** - Is written in Lua.
 - **_`[Fnl]`_** - Is written in Fennel.
+ello-lithuania/steadfast.nvim - https://github.com/ello-lithuania/steadfast.nvim - **_`[TS][LSP][Lua]`_** Four light colorschemes with warm paper backgrounds and one accent colour each, with every text colour at WCAG AA contrast.
 ryanjayleyva/kasumi.nvim - https://github.com/ryanjayleyva/kasumi.nvim - **_`[TS][LSP][Lua]`_** Muted dark colorscheme of dusty pinks, sages and greys, with matching themes for Ghostty, WezTerm, tmux and Zsh.
 heritage-themes/heritage-themes.nvim - https://github.com/heritage-themes/heritage-themes.nvim - **_`[TS][LSP][L/D][Lua]`_** A collection of 65 colorschemes drawn from the colour traditions of different cultures, with support for `lualine.nvim` and `gitsigns.nvim`.
 zacesshq/zacess.nvim - https://github.com/zacesshq/zacess.nvim - **_`[TS][LSP][L/D][Lua]`_** High contrast, yellow on black and cream color schemes with every text and syntax colour at 7:1 contrast or more.
@@ -789,6 +792,7 @@ lfilho/note2cal.nvim - https://github.com/lfilho/note2cal.nvim - Create calendar
 0styx0/abbreinder.nvim - https://github.com/0styx0/abbreinder.nvim - Abbreviation reminders.
 jakewvincent/mkdnflow.nvim - https://github.com/jakewvincent/mkdnflow.nvim - Fluent Markdown notebook navigation and management (create links, follow links, create and manage to-do lists, reference bib files, and more).
 jbyuki/nabla.nvim - https://github.com/jbyuki/nabla.nvim - Take your scientific notes.
+cxwx/cxMathPreview.nvim - https://github.com/cxwx/cxMathPreview.nvim - Render `$...$` math inside code comments as inline Unicode art; `$` in code stays untouched.
 nvim-neorg/neorg - https://github.com/nvim-neorg/neorg - Modernity meets insane extensibility. The future of organizing your life.
 nvim-orgmode/orgmode - https://github.com/nvim-orgmode/orgmode - Org-mode clone written in Lua.
 nfrid/due.nvim - https://github.com/nfrid/due.nvim - Displays due for a date string as a virtual text.
@@ -1408,6 +1412,7 @@ seandewar/actually-doom.nvim - https://github.com/seandewar/actually-doom.nvim -
 piersolenski/skifree.nvim - https://github.com/piersolenski/skifree.nvim - Play the Windows 3.1 SkiFree game.
 xiangnongWu2233/rubiks-cube.nvim - https://github.com/xiangnongWu2233/rubiks-cube.nvim - A playable Rubik's cube with auto-solver.
 navasvarela/vimdojo - https://github.com/navasvarela/vimdojo - Puzzle game for learning Vim motions and workflows, scored on keystrokes against par.
+tnm-yes-anyidea/keyrics - https://github.com/tnm-yes-anyidea/keyrics.nvim - Practice typing speed based on favourite Song lyrics,powered by LRCLIB API.
 ~chinmay/cphelper.nvim - https://git.sr.ht/~chinmay/cphelper.nvim - Helper for competitive programming written in Lua.
 xeluxee/competitest.nvim - https://github.com/xeluxee/competitest.nvim - A plugin to automate testcases management and checking for Competitive Programming contests.
 FrancescoDerme/tuna.nvim - https://github.com/FrancescoDerme/tuna.nvim - Download problems with Competitive Companion, run testcases in parallel, stress-test against a brute-force reference solution, and submit to online judges.
@@ -1483,7 +1488,6 @@ JimmyPla6z/FireVim - https://gitlab.com/JimmyPla6z/Firevim - A lightweight, opin
 gamjagoon/earlgrey.nvim - https://github.com/gamjagoon/earlgrey.nvim - A focused configuration with terminal agent notifications, per-language LSP controls, and cross-platform installers.
 LFSCamargo/nvim.setup - https://github.com/LFSCamargo/nvim.setup - Portable config with a file tree, editor tabs, and independent AI CLI chats in one window.
 MordechaiHadad/bob - https://github.com/MordechaiHadad/bob - A cross-platform, easy to use version manager.
-NTBBloodbath/nvenv - https://github.com/NTBBloodbath/nvenv - A lightweight and blazingly fast version manager.
 y3owk1n/nvs - https://github.com/y3owk1n/nvs - Another version manager with config switcher.
 gennaro-tedesco/boilit - https://github.com/gennaro-tedesco/boilit - Create boilerplate structure plugins.
 m00qek/plugin-template.nvim - https://github.com/m00qek/plugin-template.nvim - A plugin template that setups test infrastructure and GitHub Actions.
