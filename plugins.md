@@ -506,6 +506,7 @@ cxwx/shadowMyName.nvim - https://github.com/cxwx/shadowMyName.nvim - Redact sens
 - **_`[L/D]`_** - Has both "light" and "dark" variants.
 - **_`[Lua]`_** - Is written in Lua.
 - **_`[Fnl]`_** - Is written in Fennel.
+alibi85/blade-runner.nvim - https://github.com/alibi85/blade-runner.nvim - **_`[TS][LSP][Lua]`_** Neon-noir dark colorscheme with optional selective bloom shaders.
 ello-lithuania/steadfast.nvim - https://github.com/ello-lithuania/steadfast.nvim - **_`[TS][LSP][Lua]`_** Four light colorschemes with warm paper backgrounds and one accent colour each, with every text colour at WCAG AA contrast.
 ryanjayleyva/kasumi.nvim - https://github.com/ryanjayleyva/kasumi.nvim - **_`[TS][LSP][Lua]`_** Muted dark colorscheme of dusty pinks, sages and greys, with matching themes for Ghostty, WezTerm, tmux and Zsh.
 heritage-themes/heritage-themes.nvim - https://github.com/heritage-themes/heritage-themes.nvim - **_`[TS][LSP][L/D][Lua]`_** A collection of 65 colorschemes drawn from the colour traditions of different cultures, with support for `lualine.nvim` and `gitsigns.nvim`.
@@ -1353,6 +1354,7 @@ niuiic/multiple-session.nvim - https://github.com/niuiic/multiple-session.nvim -
 coffebar/neovim-project - https://github.com/coffebar/neovim-project - Declarative project management, automatic saving of sessions, uses Telescope.
 njayman/season.nvim - https://github.com/njayman/season.nvim - A lightweight plugin to manage session based on current working directory.
 Akmadan23/local-session.nvim - https://github.com/Akmadan23/local-session.nvim - A fast, minimal and implicit current-working-directory-based session manager with easy to configure session files in Lua.
+mamb0z/project-manager.nvim - https://github.com/mamb0z/project-manager.nvim - Project sessions built on auto-session, opt-in per-project language servers, and workspace symbols and diagnostics across every server in the project.
 inhesrom/remote-ssh.nvim - https://github.com/inhesrom/remote-ssh.nvim - Duplicates the basic ground level functionality of VSCode's Remote-SSH plugin, with a focus on a local editing experience to avoid remote "lag". Browse remote files, edit "remote buffers" with a full local editing experience (LSP, Tree-sitter, Telescope integration, and a file watcher).
 chipsenkbeil/distant.nvim - https://github.com/chipsenkbeil/distant.nvim - Edit files, run programs, and work with LSP on a remote machine from the comfort of your local environment.
 jamestthompson3/nvim-remote-containers - https://github.com/jamestthompson3/nvim-remote-containers - Develop inside Docker containers, just like VSCode.
@@ -1431,6 +1433,7 @@ yagiziskirik/AirSupport.nvim - https://github.com/yagiziskirik/AirSupport.nvim -
 emrearmagan/atlas.nvim - https://github.com/emrearmagan/atlas.nvim - A single workflow for GitHub, GitLab, Bitbucket, and Jira.
 mateuszwieloch/automkdir.nvim - https://github.com/mateuszwieloch/automkdir.nvim - Automatically create non-existent parent directories when writing a file.
 jghauser/mkdir.nvim - https://github.com/jghauser/mkdir.nvim - Automatically create missing directories when saving files.
+jaipandya/vimninja.nvim - https://github.com/jaipandya/vimninja.nvim - Coach that spots slow editing habits as you type and shows the faster Vim way, with lessons, a daily review and Vim golf.
 aikhe/wrapped.nvim - https://github.com/aikhe/wrapped.nvim - Visualize and review your configuration activity with stats, insights, history, heatmaps and more.
 gisketch/triforce.nvim - https://github.com/gisketch/triforce.nvim - Gamified stat tracker with XP, levels, achievements, and activity heatmaps for your coding sessions with lualine integration.
 QuentinGruber/pomodoro.nvim - https://github.com/QuentinGruber/pomodoro.nvim - Use the Pomodoro Technique with built-in session tracking and break reminders.
@@ -1487,6 +1490,7 @@ plutowang/nvim.pack - https://github.com/plutowang/nvim.pack - Declarative, even
 JimmyPla6z/FireVim - https://gitlab.com/JimmyPla6z/Firevim - A lightweight, opinionated Neovim distribution with a single `init.lua`, built on Neovim 0.12+.
 gamjagoon/earlgrey.nvim - https://github.com/gamjagoon/earlgrey.nvim - A focused configuration with terminal agent notifications, per-language LSP controls, and cross-platform installers.
 LFSCamargo/nvim.setup - https://github.com/LFSCamargo/nvim.setup - Portable config with a file tree, editor tabs, and independent AI CLI chats in one window.
+sazardev/leader - https://github.com/sazardev/leader - A fast, opinionated configuration with its own GPU window (Rust + wgpu), Zed-like menus, project sessions and an inline AI agent.
 MordechaiHadad/bob - https://github.com/MordechaiHadad/bob - A cross-platform, easy to use version manager.
 y3owk1n/nvs - https://github.com/y3owk1n/nvs - Another version manager with config switcher.
 gennaro-tedesco/boilit - https://github.com/gennaro-tedesco/boilit - Create boilerplate structure plugins.
