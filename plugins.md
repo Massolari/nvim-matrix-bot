@@ -126,7 +126,7 @@ saghen/blink.cmp - https://github.com/saghen/blink.cmp - Really fast completion 
 zbirenbaum/copilot.lua - https://github.com/zbirenbaum/copilot.lua - Fully featured Lua replacement for [GitHub/copilot.vim](https://github.com/github/copilot.vim).
 brianaung/compl.nvim - https://github.com/brianaung/compl.nvim - A minimal and dependency-free auto-completion built on top of Vim's ins-completion mechanism.
 coder/claudecode.nvim - https://github.com/coder/claudecode.nvim - Claude Code integration using the WebSocket-based MCP protocol, with selection and diagnostics context sharing plus inline diffs.
-  hebercosfer/floating-claude.nvim - https://github.com/hebercosfer/floating-claude.nvim - Floating terminal provider for [claudecode.nvim](https://github.com/coder/claudecode.nvim) that collapses into a corner notification while Claude edits and returns once idle.
+  hebercosfer/floating-claude.nvim - https://github.com/hebercosfer/floating-claude.nvim - Floating terminal for [claudecode.nvim](https://github.com/coder/claudecode.nvim) that hides into a corner message, plus an inline mode.
 raymondware/herdr.nvim - https://github.com/raymondware/herdr.nvim - Floating terminal and agent-state visibility for the herdr agent multiplexer: status float, statusline counts, and background polling.
 saya-ashen/agent-workbench.nvim - https://github.com/saya-ashen/agent-workbench.nvim - Workspace frontend for pi.dev with sessions, diff review, and persistent shell worksheets.
 nwiizo/signalbox.nvim - https://github.com/nwiizo/signalbox.nvim - Attention-first control surface for monitoring and routing persistent Herdr coding agents.
@@ -184,6 +184,7 @@ mrwatts88/ghost.nvim - https://github.com/mrwatts88/ghost.nvim - Write a questio
 kova1max/float-claude.nvim - https://github.com/kova1max/float-claude.nvim - Ask Claude Code about the current file or selection from a popup, using the `claude` CLI subscription instead of an API key.
 vshulcz/deja-vu - https://github.com/vshulcz/deja-vu - Local session search, line-level blame, and cross-agent handoff via Snacks, Telescope, or `fzf-lua`.
 ~foosoft/boomer.nvim - https://git.sr.ht/~foosoft/boomer.nvim - Minimalist agent chat buffer for Codex and ACP agents such as Copilot CLI, Gemini CLI, and Claude Agent.
+therestlesscat/agent-review.nvim - https://github.com/therestlesscat/agent-review.nvim - PR-style code reviews for AI coding agents with side-by-side diffs, inline comments, and interactive review discussions.
 alessio-vivaldelli/java-creator-nvim - https://github.com/alessio-vivaldelli/java-creator-nvim - Interactive Java file creator with automatic package detection, supporting classes, interfaces, enums, records and abstract classes.
 Julian/lean.nvim - https://github.com/Julian/lean.nvim - Support for the [Lean Theorem Prover](https://leanprover.github.io/).
 nvim-flutter/flutter-tools.nvim - https://github.com/nvim-flutter/flutter-tools.nvim - Build Flutter and Dart applications using the native LSP.
@@ -412,6 +413,7 @@ wsdjeg/picker.nvim - https://github.com/wsdjeg/picker.nvim - Simple fuzzy finder
 juniorsundar/refer.nvim - https://github.com/juniorsundar/refer.nvim - A minimalist picker that doesn't get in your way.
 dtormoen/neural-open.nvim - https://github.com/dtormoen/neural-open.nvim - Intelligent `snacks.nvim` picker that teaches a neural network to rank files by what you're most likely to open next.
 Irdis/swimd - https://github.com/Irdis/swimd - A fast C-based fuzzy file finder with SIMD acceleration, Git integration, and file watching.
+hebercosfer/telescope-controlk.nvim - https://github.com/hebercosfer/telescope-controlk.nvim - Qt Creator-style locator: one Telescope picker with prefixes for files, symbols, CMake targets and more.
 nvim-tree/nvim-tree.lua - https://github.com/nvim-tree/nvim-tree.lua - A simple and fast file explorer tree.
 luukvbaal/nnn.nvim - https://github.com/luukvbaal/nnn.nvim - File explorer powered by [nnn](https://github.com/jarun/nnn) and Lua.
 tamago324/lir.nvim - https://github.com/tamago324/lir.nvim - Simple file explorer.
@@ -687,6 +689,7 @@ Senal-D-A-Gunaratna/matugen.nvim - https://github.com/Senal-D-A-Gunaratna/matuge
 nitinbhat972/cwal.nvim - https://github.com/nitinbhat972/cwal.nvim - Generates dynamic colorschemes from cwal-generated color palettes.
 Malick-Tammal/chroma.nvim - https://github.com/Malick-Tammal/chroma.nvim - Fast, customizable Lua theming engine for Neovim with 99+ base46-compatible colorschemes.
 j4flmao/themeforge_nvim - https://github.com/j4flmao/themeforge_nvim - Visual theme workbench to preview, blend, and tune editor colors without editing config files.
+cosmicbuffalo/tweaker.nvim - https://github.com/cosmicbuffalo/tweaker.nvim - Tweak highlight groups live from a floating window, then bake your overrides into a standalone colorscheme.
 DrKJeff16/which-colorscheme.nvim - https://github.com/DrKJeff16/which-colorscheme.nvim - Cycle between colorschemes using either custom or autogenerated `which-key.nvim` bindings.
 itsfernn/auto-gnome-theme.nvim - https://github.com/itsfernn/auto-gnome-theme.nvim - Fast colorscheme switcher following GNOME system's light/dark mode (based on `gsetting monitor`).
 flashcodes-themayankjha/fkthemes.nvim - https://github.com/flashcodes-themayankjha/fkthemes.nvim - A fast, lightweight and powerful theme switcher written in Lua.
@@ -1459,7 +1462,7 @@ pgosar/CyberNvim - https://github.com/pgosar/CyberNvim - The world's simplest an
 sontungexpt/stinvim - https://github.com/sontungexpt/stinvim - Configuration for Full-Stack developers.
 Abstract-IDE/Abstract - https://github.com/Abstract-IDE/Abstract - Configuration to achieve the power of Modern IDE.
 CosmicNvim/CosmicNvim - https://github.com/CosmicNvim/CosmicNvim - CosmicNvim is a lightweight and opinionated config for web development, specifically designed to provide a COSMIC programming experience.
-artart222/CodeArt - https://github.com/artart222/CodeArt - A fast general-purpose IDE written entirely in Lua with an installer for Linux/Windows/macOS and built-in `:CodeArtUpdate` command for updating it.
+artart222/CodeArt - https://github.com/artart222/CodeArt - A batteries-included IDE with language packs, a setup wizard, and rollbackable updates.
 LazyVim/LazyVim - https://github.com/LazyVim/LazyVim - Full-fledged IDE powered by **lazy.nvim** to make it easy to customize and extend your config.
 legobeat/l7-devenv - https://github.com/legobeat/l7-devenv - Security-focused IDE with a hackable (in the right way) framework based on Neovim and shell.
 crispybaccoon/chaivim - https://github.com/crispybaccoon/chaivim - Easily configurable distro with solid defaults and a cozy editor experience.
@@ -1492,6 +1495,7 @@ JimmyPla6z/FireVim - https://gitlab.com/JimmyPla6z/Firevim - A lightweight, opin
 gamjagoon/earlgrey.nvim - https://github.com/gamjagoon/earlgrey.nvim - A focused configuration with terminal agent notifications, per-language LSP controls, and cross-platform installers.
 LFSCamargo/nvim.setup - https://github.com/LFSCamargo/nvim.setup - Portable config with a file tree, editor tabs, and independent AI CLI chats in one window.
 sazardev/leader - https://github.com/sazardev/leader - A fast, opinionated configuration with its own GPU window (Rust + wgpu), Zed-like menus, project sessions and an inline AI agent.
+Ralpberry-Labs/neovim-starter-config - https://github.com/Ralpberry-Labs/neovim-starter-config - Small, documented starter configuration in Lua using the built-in `vim.pack`, native LSP with Mason, blink.cmp, Telescope and Tree-sitter, with every line explained.
 MordechaiHadad/bob - https://github.com/MordechaiHadad/bob - A cross-platform, easy to use version manager.
 y3owk1n/nvs - https://github.com/y3owk1n/nvs - Another version manager with config switcher.
 gennaro-tedesco/boilit - https://github.com/gennaro-tedesco/boilit - Create boilerplate structure plugins.
