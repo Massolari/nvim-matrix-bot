@@ -185,6 +185,7 @@ kova1max/float-claude.nvim - https://github.com/kova1max/float-claude.nvim - Ask
 vshulcz/deja-vu - https://github.com/vshulcz/deja-vu - Local session search, line-level blame, and cross-agent handoff via Snacks, Telescope, or `fzf-lua`.
 ~foosoft/boomer.nvim - https://git.sr.ht/~foosoft/boomer.nvim - Minimalist agent chat buffer for Codex and ACP agents such as Copilot CLI, Gemini CLI, and Claude Agent.
 therestlesscat/agent-review.nvim - https://github.com/therestlesscat/agent-review.nvim - PR-style code reviews for AI coding agents with side-by-side diffs, inline comments, and interactive review discussions.
+MikeClintonAI/zeroshot.nvim - https://github.com/MikeClintonAI/zeroshot.nvim - Rewrite visual selections in place using 996 tone and style presets (ZeroShot writing lenses) via Telescope, `fzf-lua`, or `vim.ui.select`, with optional local Ollama support.
 alessio-vivaldelli/java-creator-nvim - https://github.com/alessio-vivaldelli/java-creator-nvim - Interactive Java file creator with automatic package detection, supporting classes, interfaces, enums, records and abstract classes.
 Julian/lean.nvim - https://github.com/Julian/lean.nvim - Support for the [Lean Theorem Prover](https://leanprover.github.io/).
 nvim-flutter/flutter-tools.nvim - https://github.com/nvim-flutter/flutter-tools.nvim - Build Flutter and Dart applications using the native LSP.
