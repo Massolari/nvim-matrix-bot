@@ -1,4 +1,3 @@
-alyxshang/nuwa.nvim - https://github.com/alyxshang/nuwa.nvim - A light package manager.
 lewis6991/pckr.nvim - https://github.com/lewis6991/pckr.nvim - Spiritual successor of `wbthomason/packer.nvim`.
 savq/paq-nvim - https://github.com/savq/paq-nvim - Package manager written in Lua.
 folke/lazy.nvim - https://github.com/folke/lazy.nvim - A modern plugin manager, featuring a graphical interface, async execution, a lockfile and more.
@@ -30,7 +29,7 @@ retran/meow.yarn.nvim - https://github.com/retran/meow.yarn.nvim - Interactive L
 ray-x/navigator.lua - https://github.com/ray-x/navigator.lua - Learn existing code quickly and navigate code like a breeze. A swiss army knife makes exploring LSP and Tree-sitter symbols a piece of cake.
 hedyhli/outline.nvim - https://github.com/hedyhli/outline.nvim - A significantly enhanced and refactored fork of `symbols-outline.nvim`.
 stevearc/aerial.nvim - https://github.com/stevearc/aerial.nvim - A code outline window for skimming and quick navigation.
-hasansujon786/nvim-navbuddy - https://github.com/hasansujon786/nvim-navbuddy - A simple popup display that provides breadcrumbs like navigation feature but in keyboard centric manner, inspired by the `ranger` file manager.
+SmiteshP/nvim-navbuddy - https://github.com/SmiteshP/nvim-navbuddy - A simple popup display that provides breadcrumbs like navigation features using LSP.
 tamago324/nlsp-settings.nvim - https://github.com/tamago324/nlsp-settings.nvim - Setup LSP with JSON or YAML files.
 jakewvincent/texmagic.nvim - https://github.com/jakewvincent/texmagic.nvim - Enhance the lspconfig settings for Texlab by defining any number of custom LaTeX build engines and selecting them with magic comments.
 aznhe21/actions-preview.nvim - https://github.com/aznhe21/actions-preview.nvim - Fully customizable previewer for LSP code actions.
@@ -598,7 +597,6 @@ thesimonho/kanagawa-paper - https://github.com/thesimonho/kanagawa-paper - **_`[
 kevinm6/kurayami.nvim - https://github.com/kevinm6/kurayami.nvim - **_`[TS][LSP][Lua]`_** Dark only theme with Tree-sitter support.
 cpea2506/one_monokai.nvim - https://github.com/cpea2506/one_monokai.nvim - **_`[TS][LSP][Lua]`_** One Monokai theme written in Lua.
 phha/zenburn.nvim - https://github.com/phha/zenburn.nvim - **_`[TS][Lua]`_** A low-contrast dark colorscheme with support for various plugins.
-chrsm/paramount-ng.nvim - https://github.com/chrsm/paramount-ng.nvim - **_`[TS][Lua]`_** A dark color scheme written using Lush. Tree-sitter supported.
 qaptoR-nvim/chocolatier.nvim - https://github.com/qaptoR-nvim/chocolatier.nvim - **_`[TS][LSP][Lua]`_** An espresso/kimbie inspired chocolatey theme adapted from ellisonleao/gruvbox.nvim theme as a code template.
 rockyzhang24/arctic.nvim - https://github.com/rockyzhang24/arctic.nvim - **_`[TS][LSP][Lua]`_** A colorscheme ported from VSCode Dark+ theme with the strict and precise color picking for both the editor and UI.
 ramojus/mellifluous.nvim - https://github.com/ramojus/mellifluous.nvim - **_`[TS][LSP][L/D][Lua]`_** Pleasant and productive colorscheme.
@@ -805,7 +803,6 @@ nfrid/due.nvim - https://github.com/nfrid/due.nvim - Displays due for a date str
 jbyuki/venn.nvim - https://github.com/jbyuki/venn.nvim - Draw ASCII diagrams.
 nvim-telekasten/telekasten.nvim - https://github.com/nvim-telekasten/telekasten.nvim - Work with a text-based, Markdown zettelkasten / wiki and mix it with a journal, based on telescope.nvim.
 zk-org/zk-nvim - https://github.com/zk-org/zk-nvim -  Provides integration with `zk`, a plain text note-taking assistant.
-chrsm/impulse.nvim - https://github.com/chrsm/impulse.nvim - Read Notion.so notes.
 obsidian-nvim/obsidian.nvim - https://github.com/obsidian-nvim/obsidian.nvim - Plugin for Obsidian, written in Lua.
 jjuchara/obsidian-tasks.nvim - https://github.com/jjuchara/obsidian-tasks.nvim - Keyboard-first Obsidian task management across multiple vaults with ordered tag trees.
 IlyasYOY/obs.nvim - https://github.com/IlyasYOY/obs.nvim - Your Obsidian notes at the speed of thought.
