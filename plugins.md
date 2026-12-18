@@ -185,6 +185,7 @@ vshulcz/deja-vu - https://github.com/vshulcz/deja-vu - Local session search, lin
 ~foosoft/boomer.nvim - https://git.sr.ht/~foosoft/boomer.nvim - Minimalist agent chat buffer for Codex and ACP agents such as Copilot CLI, Gemini CLI, and Claude Agent.
 therestlesscat/agent-review.nvim - https://github.com/therestlesscat/agent-review.nvim - PR-style code reviews for AI coding agents with side-by-side diffs, inline comments, and interactive review discussions.
 MikeClintonAI/zeroshot.nvim - https://github.com/MikeClintonAI/zeroshot.nvim - Rewrite visual selections in place using 996 tone and style presets (ZeroShot writing lenses) via Telescope, `fzf-lua`, or `vim.ui.select`, with optional local Ollama support.
+folke/sidekick.nvim - https://github.com/folke/sidekick.nvim - AI sidekick with Copilot Next Edit Suggestions and an integrated terminal for AI CLI tools.
 alessio-vivaldelli/java-creator-nvim - https://github.com/alessio-vivaldelli/java-creator-nvim - Interactive Java file creator with automatic package detection, supporting classes, interfaces, enums, records and abstract classes.
 Julian/lean.nvim - https://github.com/Julian/lean.nvim - Support for the [Lean Theorem Prover](https://leanprover.github.io/).
 nvim-flutter/flutter-tools.nvim - https://github.com/nvim-flutter/flutter-tools.nvim - Build Flutter and Dart applications using the native LSP.
@@ -301,6 +302,7 @@ kibi2/tirenvi.nvim - https://github.com/kibi2/tirenvi.nvim - Edit Markdown and C
 itsfernn/vimtex-follow - https://github.com/itsfernn/vimtex-follow - Adds a toggleable "follow mode", synchronizing your PDF viewer with your cursor position.
 ywsrock/nvim-md-preview - https://github.com/ywsrock/nvim-md-preview - Markdown preview in your browser with two-way cursor sync, Mermaid and KaTeX support, and PDF/DOCX/HTML/EPUB export.
 Kepler2024/iterm-preview.nvim - https://github.com/Kepler2024/iterm-preview.nvim - Route `markdown-preview.nvim` live previews into an iTerm2 browser split pane instead of an external browser window, with scroll sync.
+ice345/markdown-table-wrap.nvim - https://github.com/ice345/markdown-table-wrap.nvim - Render wide Markdown tables with wrapped cells in full-document, inline, or floating views, without rewriting the source.
 assetfeed/assetfeed.nvim - https://github.com/assetfeed/assetfeed.nvim - Check selected lines or a buffer for AI writing and mark the flagged paragraphs as diagnostics.
 potamides/pantran.nvim - https://github.com/potamides/pantran.nvim - Translate your text with an interactive translation window.
 niuiic/translate.nvim - https://github.com/niuiic/translate.nvim - Invoke any translation engine via shell command.
