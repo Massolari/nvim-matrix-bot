@@ -905,6 +905,7 @@ y3owk1n/undo-glow.nvim - https://github.com/y3owk1n/undo-glow.nvim/ - Animated g
 gen740/SmoothCursor.nvim - https://github.com/gen740/SmoothCursor.nvim - Add fancy sub-cursor to signcolumn to show your scroll or jump direction.
 indium114/smudge.nvim - https://github.com/indium114/smudge.nvim - Performant cursor animations.
 RedEye-Developers/starfall.nvim - https://github.com/RedEye-Developers/starfall.nvim - Star twinkling, falling and shooting star crossing animation in background.
+pyeprog/termode.nvim - https://github.com/pyeprog/termode.nvim - Full editing and LSP support for shell commands, including support for multiple sessions, automatic CWD synchronization, and opening files from the shell.
 TheLazyCat00/termfile-nvim - https://github.com/TheLazyCat00/termfile-nvim - Turn files into persistent terminal sessions that flawlessly allow for background work.
 TheLazyCat00/runner-nvim - https://github.com/TheLazyCat00/runner-nvim - Run commands in a floating terminal and keep track of the last command executed per CWD, making it easy to repeat build or test commands.
 LuxVim/nvim-luxterm - https://github.com/LuxVim/nvim-luxterm - A floating-window terminal session manager, offering elegant multi-terminal organization, live previews, and intuitive navigation with modern UI design. Manage, switch, and customize multiple terminals effortlessly.
@@ -1015,6 +1016,7 @@ caskstrength/nvim-soil - https://codeberg.org/caskstrength/nvim-soil - Run Plant
 pewpewnor/dove.nvim - https://github.com/pewpewnor/dove.nvim - Define and execute arbitrary shell commands or Lua code on the fly for file, project, or global contexts.
 trimclain/builder.nvim - https://github.com/trimclain/builder.nvim - Build and run files with configurable commands and output in split or floating windows, inspired by Sublime Text's build system.
 cxwx/rslime.nvim - https://github.com/cxwx/rslime.nvim - Slime-style REPL for the CERN ROOT C++ interpreter (Cling); send `// %%` cells to `root -l`, with kernel restart, `.undo`, and `THttpServer` inspection.
+GeorgeKiritsis/folio.nvim - https://github.com/GeorgeKiritsis/folio.nvim - Edit Jupyter notebooks with Vim motions, and run cells on a Jupyter kernel.
 saghen/blink.lib - https://github.com/saghen/blink.lib - Generic utilities for all other `blink.*` plugins.
 folke/lazydev.nvim - https://github.com/folke/lazydev.nvim - Faster LuaLS setup.
 lumen-oss/luarocks-tag-release - https://github.com/lumen-oss/luarocks-tag-release - A GitHub action that publishes your plugins to LuaRocks.
