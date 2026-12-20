@@ -185,6 +185,7 @@ vshulcz/deja-vu - https://github.com/vshulcz/deja-vu - Local session search, lin
 ~foosoft/boomer.nvim - https://git.sr.ht/~foosoft/boomer.nvim - Minimalist agent chat buffer for Codex and ACP agents such as Copilot CLI, Gemini CLI, and Claude Agent.
 therestlesscat/agent-review.nvim - https://github.com/therestlesscat/agent-review.nvim - PR-style code reviews for AI coding agents with side-by-side diffs, inline comments, and interactive review discussions.
 MikeClintonAI/zeroshot.nvim - https://github.com/MikeClintonAI/zeroshot.nvim - Rewrite visual selections in place using 996 tone and style presets (ZeroShot writing lenses) via Telescope, `fzf-lua`, or `vim.ui.select`, with optional local Ollama support.
+mathiasbrito/aineo - https://github.com/mathiasbrito/aineo - A workspace for Claude in Neovim. Write code, find issues, fix and get code explanations and more in a feature-rich plugin.
 folke/sidekick.nvim - https://github.com/folke/sidekick.nvim - AI sidekick with Copilot Next Edit Suggestions and an integrated terminal for AI CLI tools.
 alessio-vivaldelli/java-creator-nvim - https://github.com/alessio-vivaldelli/java-creator-nvim - Interactive Java file creator with automatic package detection, supporting classes, interfaces, enums, records and abstract classes.
 Julian/lean.nvim - https://github.com/Julian/lean.nvim - Support for the [Lean Theorem Prover](https://leanprover.github.io/).
@@ -487,6 +488,7 @@ wsdjeg/bufdel.nvim - https://github.com/wsdjeg/bufdel.nvim - Delete buffers with
 m-demare/attempt.nvim - https://github.com/m-demare/attempt.nvim - Manage and run temporary buffers.
 iago-lito/bufmarks.nvim - https://codeberg.org/iago-lito/bufmarks.nvim - Navigation method inspired from Harpoon, but indexing buffers with "mark"-like keys instead of an ordered list.
 tiagovla/scope.nvim - https://github.com/tiagovla/scope.nvim - Scope buffers to individual tabs while keeping native buffer navigation commands.
+sontungexpt/witch-colors - https://github.com/sontungexpt/witch-colors - Modern performance colorizer lazy by design.
 catgoose/nvim-colorizer.lua - https://github.com/catgoose/nvim-colorizer.lua - A high-performance color highlighter which has no external dependencies.
 winston0410/range-highlight.nvim - https://github.com/winston0410/range-highlight.nvim - An extremely lightweight plugin (~ 120loc) that highlights ranges you have entered in commandline.
 folke/twilight.nvim - https://github.com/folke/twilight.nvim - Dim inactive portions of the code you're editing using Tree-sitter.
@@ -511,6 +513,7 @@ cxwx/shadowMyName.nvim - https://github.com/cxwx/shadowMyName.nvim - Redact sens
 - **_`[L/D]`_** - Has both "light" and "dark" variants.
 - **_`[Lua]`_** - Is written in Lua.
 - **_`[Fnl]`_** - Is written in Fennel.
+pyman666/loong.nvim - https://github.com/pyman666/loong.nvim - **_`[TS][LSP][L/D][Lua]`_** Traditional Chinese Han-style colorscheme.
 alibi85/blade-runner.nvim - https://github.com/alibi85/blade-runner.nvim - **_`[TS][LSP][Lua]`_** Neon-noir dark colorscheme with optional selective bloom shaders.
 ello-lithuania/steadfast.nvim - https://github.com/ello-lithuania/steadfast.nvim - **_`[TS][LSP][Lua]`_** Four light colorschemes with warm paper backgrounds and one accent colour each, with every text colour at WCAG AA contrast.
 ryanjayleyva/kasumi.nvim - https://github.com/ryanjayleyva/kasumi.nvim - **_`[TS][LSP][Lua]`_** Muted dark colorscheme of dusty pinks, sages and greys, with matching themes for Ghostty, WezTerm, tmux and Zsh.
