@@ -1288,6 +1288,7 @@ Chiarandini/smart-enter.nvim - https://github.com/Chiarandini/smart-enter.nvim -
 yaocccc/visual-multi.nvim - https://github.com/yaocccc/visual-multi.nvim - A fast, core-focused multi-cursor plugin written in Lua with Normal, Insert, and Extend modes.
 iago-lito/lastput.nvim - https://codeberg.org/iago-lito/lastput.nvim - One mapping to (re)select the last piece of text you've pasted.
 LongYinStudio/suda.nvim - https://github.com/LongYinStudio/suda.nvim - Transparent, "sudo-like" privilege elevation without virtual URI hacks.
+neur1n/mcursor.nvim - https://github.com/neur1n/mcursor.nvim - Extend native multicursor editing with commands to mark or skip search matches.
 jeangiraldoo/codedocs.nvim - https://github.com/jeangiraldoo/codedocs.nvim - A powerful and customizable annotation framework with support for many languages and annotation conventions.
 numToStr/Comment.nvim - https://github.com/numToStr/Comment.nvim - Smart and powerful comment plugin. Supports commentstring, motions, dot-repeat and more.
 b3nj5m1n/kommentary - https://github.com/b3nj5m1n/kommentary - Commenting plugin written in Lua.
