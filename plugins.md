@@ -126,6 +126,7 @@ zbirenbaum/copilot.lua - https://github.com/zbirenbaum/copilot.lua - Fully featu
 brianaung/compl.nvim - https://github.com/brianaung/compl.nvim - A minimal and dependency-free auto-completion built on top of Vim's ins-completion mechanism.
 coder/claudecode.nvim - https://github.com/coder/claudecode.nvim - Claude Code integration using the WebSocket-based MCP protocol, with selection and diagnostics context sharing plus inline diffs.
   hebercosfer/floating-claude.nvim - https://github.com/hebercosfer/floating-claude.nvim - Floating terminal for [claudecode.nvim](https://github.com/coder/claudecode.nvim) that hides into a corner message, plus an inline mode.
+pyman666/agent-buffer.nvim - https://github.com/pyman666/agent-buffer.nvim - Run any CLI coding agent as a native terminal buffer, with agent-to-agent messaging.
 raymondware/herdr.nvim - https://github.com/raymondware/herdr.nvim - Floating terminal and agent-state visibility for the herdr agent multiplexer: status float, statusline counts, and background polling.
 saya-ashen/agent-workbench.nvim - https://github.com/saya-ashen/agent-workbench.nvim - Workspace frontend for pi.dev with sessions, diff review, and persistent shell worksheets.
 nwiizo/signalbox.nvim - https://github.com/nwiizo/signalbox.nvim - Attention-first control surface for monitoring and routing persistent Herdr coding agents.
@@ -154,7 +155,6 @@ GeorgesAlkhouri/nvim-aider - https://github.com/GeorgesAlkhouri/nvim-aider - Sea
 CopilotC-Nvim/CopilotChat.nvim - https://github.com/CopilotC-Nvim/CopilotChat.nvim - A chat interface for GitHub Copilot that allows you to directly ask and receive answers to coding-related questions.
 tzachar/cmp-ai - https://github.com/tzachar/cmp-ai - This is a general purpose AI source for nvim-cmp, easily adapted to any REST API supporting remote code completion.
 milanglacier/minuet-ai.nvim - https://github.com/milanglacier/minuet-ai.nvim - Minuet offers code completion from LLM providers including OpenAI (compatible), Gemini, Claude, Ollama, Deepseek and more providers, with support for nvim-cmp, blink.cmp and virtual-text frontend.
-pyman666/agent-buffer.nvim - https://github.com/pyman666/agent-buffer.nvim - Run any CLI coding agent as a native terminal buffer.
 yetone/avante.nvim - https://github.com/yetone/avante.nvim - Chat with your code as if you are in Cursor AI IDE.
 Kurama622/llm.nvim - https://github.com/Kurama622/llm.nvim - Free large language model (LLM) support, provides commands to interact with LLM.
 3v0k4/exit.nvim - https://github.com/3v0k4/exit.nvim - Prompt LLMs (large language models) to write Vim commands.
@@ -599,6 +599,7 @@ luisiacc/gruvbox-baby - https://github.com/luisiacc/gruvbox-baby - **_`[TS][LSP]
 titanzero/zephyrium - https://github.com/titanzero/zephyrium - **_`[TS][Lua]`_** A zephyr-esque theme, written in Lua, with Tree-sitter support.
 rebelot/kanagawa.nvim - https://github.com/rebelot/kanagawa.nvim - **_`[TS][LSP][L/D][Lua]`_** A dark colorscheme inspired by the colors of the famous painting by Katsushika Hokusai.
 thesimonho/kanagawa-paper - https://github.com/thesimonho/kanagawa-paper - **_`[TS][LSP][L/D][Lua]`_** Remixed light and dark Kanagawa colourschemes with muted colors.
+karawangdev/Karawang-theme - https://github.com/karawangdev/Karawang-theme - **_`[TS][LSP][L/D][Lua]`_** Dual-climate colorscheme inspired by Karawang geography.
 kevinm6/kurayami.nvim - https://github.com/kevinm6/kurayami.nvim - **_`[TS][LSP][Lua]`_** Dark only theme with Tree-sitter support.
 cpea2506/one_monokai.nvim - https://github.com/cpea2506/one_monokai.nvim - **_`[TS][LSP][Lua]`_** One Monokai theme written in Lua.
 phha/zenburn.nvim - https://github.com/phha/zenburn.nvim - **_`[TS][Lua]`_** A low-contrast dark colorscheme with support for various plugins.
