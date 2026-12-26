@@ -187,6 +187,8 @@ therestlesscat/agent-review.nvim - https://github.com/therestlesscat/agent-revie
 MikeClintonAI/zeroshot.nvim - https://github.com/MikeClintonAI/zeroshot.nvim - Rewrite visual selections in place using 996 tone and style presets (ZeroShot writing lenses) via Telescope, `fzf-lua`, or `vim.ui.select`, with optional local Ollama support.
 mathiasbrito/aineo - https://github.com/mathiasbrito/aineo - A workspace for Claude in Neovim. Write code, find issues, fix and get code explanations and more in a feature-rich plugin.
 folke/sidekick.nvim - https://github.com/folke/sidekick.nvim - AI sidekick with Copilot Next Edit Suggestions and an integrated terminal for AI CLI tools.
+drealform/contrepoint.nvim - https://github.com/drealform/contrepoint.nvim - Apply AI-generated code from the Contrepoint app one change at a time, so you understand and decide what lands.
+akyTheDev/iz.nvim - https://github.com/akyTheDev/iz.nvim - Review loop for AI coding agents: stage hunks to approve them, send line comments to the agent, and check its replies in the diff.
 alessio-vivaldelli/java-creator-nvim - https://github.com/alessio-vivaldelli/java-creator-nvim - Interactive Java file creator with automatic package detection, supporting classes, interfaces, enums, records and abstract classes.
 Julian/lean.nvim - https://github.com/Julian/lean.nvim - Support for the [Lean Theorem Prover](https://leanprover.github.io/).
 nvim-flutter/flutter-tools.nvim - https://github.com/nvim-flutter/flutter-tools.nvim - Build Flutter and Dart applications using the native LSP.
@@ -768,6 +770,7 @@ leo-alvarenga/homecoming.nvim - https://github.com/leo-alvarenga/homecoming.nvim
 Amansingh-afk/milli.nvim - https://github.com/Amansingh-afk/milli.nvim - Animated ASCII splash screens with bundled animations and custom image or GIF support.
 zdcthomas/sprout.nvim - https://github.com/zdcthomas/sprout.nvim - An ASCII art bonsai for your start screen that grows as the day goes forward.
 hawknewton/matrix-splash.nvim - https://github.com/hawknewton/matrix-splash.nvim - Customizable Matrix-inspired splash screen.
+shellheim/ashaar.nvim - https://github.com/shellheim/ashaar.nvim - Random Urdu couplets in Roman script for the footer of an `alpha` start screen.
 nvim-tree/nvim-web-devicons - https://github.com/nvim-tree/nvim-web-devicons - A Lua fork of [vim-devicons](https://github.com/ryanoasis/vim-devicons).
 nvim-mini/mini.nvim#mini.icons - https://github.com/nvim-mini/mini.nvim/blob/main/readmes/mini-icons.md - Module of `mini.nvim` meant as a general icon provider. Uses fixed set of highlight groups. Supports various categories, icon and style customizations, caching for performance. Integrates with built-in filetype matching.
 2KAbhishek/nerdy.nvim - https://github.com/2KAbhishek/nerdy.nvim/ - Find and insert the latest nerd font glyphs.
@@ -1051,6 +1054,7 @@ chrisgve/databox.nvim - https://github.com/chrisgve/databox.nvim - Encrypted sto
 BirdeeHub/lze - https://github.com/BirdeeHub/lze - A lazy-loading library for plugins.
 lumen-oss/lz.n - https://github.com/lumen-oss/lz.n - A simple lazy loading library for plugins.
 jrop/morph.nvim - https://github.com/jrop/morph.nvim - A React-like renderer for building interactive buffers/TUIs.
+olimorris/agentsdk.nvim - https://github.com/olimorris/agentsdk.nvim - SDK for connecting plugins to LLMs and agents, over HTTP and ACP.
 aileot/nvim-thyme - https://github.com/aileot/nvim-thyme - Zero-overhead Fennel JIT compiler with safety rollbacks and [parinfer-rust](https://github.com/eraserhd/parinfer-rust) integration.
 Olical/aniseed - https://github.com/Olical/aniseed - Configure and extend your editor with Fennel.
 Olical/nfnl - https://github.com/Olical/nfnl - Streamlined successor to Aniseed, compiling Fennel to Lua on file write.
@@ -1463,6 +1467,7 @@ caskstrength/nvim-dbeer - https://codeberg.org/caskstrength/nvim-dbeer - Minimal
 tashikomaaa/neomongo.nvim - https://github.com/tashikomaaa/neomongo.nvim - Explore, query, and edit MongoDB collections directly through a Telescope-powered dashboard.
 joryeugene/dadbod-grip.nvim - https://github.com/joryeugene/dadbod-grip.nvim - Database editor with inline cell editing, staged mutations with live SQL preview, schema browser, DDL, AI SQL generation, FK navigation, and DuckDB/Parquet support.
 clang-engineer/dadbod-vertica.nvim - https://github.com/clang-engineer/dadbod-vertica.nvim - Vertica adapter for [vim-dadbod](https://github.com/tpope/vim-dadbod) via the official `vsql` client, with schema-tree integration for `vim-dadbod-ui`.
+luigimorel/schemalint.nvim - https://github.com/luigimorel/schemalint.nvim - An adapter for [schemalint](https://github.com/kristiandupont/schemalint), the PostgreSQL database-schema linter.
 tokiory/neovim-boilerplate - https://github.com/tokiory/neovim-boilerplate - Starter boilerplate for making new configurations.
 frans-johansson/lazy-nvim-starter - https://github.com/frans-johansson/lazy-nvim-starter - Starter boilerplate with lazy plugin manager.
 abdellatif-temsamani/adev.nvim - https://github.com/abdellatif-temsamani/adev.nvim - The over-engineered Neovim distribution for developers who want everything.
