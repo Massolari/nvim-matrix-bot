@@ -124,9 +124,9 @@ saghen/blink.cmp - https://github.com/saghen/blink.cmp - Really fast completion 
   benborla/at-file.nvim - https://github.com/benborla/at-file.nvim - `blink.cmp` source for file path completion using `@`.
 zbirenbaum/copilot.lua - https://github.com/zbirenbaum/copilot.lua - Fully featured Lua replacement for [GitHub/copilot.vim](https://github.com/github/copilot.vim).
 brianaung/compl.nvim - https://github.com/brianaung/compl.nvim - A minimal and dependency-free auto-completion built on top of Vim's ins-completion mechanism.
+dusk1644/agent-buffer.nvim - https://github.com/dusk1644/agent-buffer.nvim - Run any CLI agent as a native terminal buffer, with built-in agent-to-agent messaging and coordination.
 coder/claudecode.nvim - https://github.com/coder/claudecode.nvim - Claude Code integration using the WebSocket-based MCP protocol, with selection and diagnostics context sharing plus inline diffs.
   hebercosfer/floating-claude.nvim - https://github.com/hebercosfer/floating-claude.nvim - Floating terminal for [claudecode.nvim](https://github.com/coder/claudecode.nvim) that hides into a corner message, plus an inline mode.
-pyman666/agent-buffer.nvim - https://github.com/pyman666/agent-buffer.nvim - Run any CLI coding agent as a native terminal buffer, with agent-to-agent messaging.
 raymondware/herdr.nvim - https://github.com/raymondware/herdr.nvim - Floating terminal and agent-state visibility for the herdr agent multiplexer: status float, statusline counts, and background polling.
 saya-ashen/agent-workbench.nvim - https://github.com/saya-ashen/agent-workbench.nvim - Workspace frontend for pi.dev with sessions, diff review, and persistent shell worksheets.
 nwiizo/signalbox.nvim - https://github.com/nwiizo/signalbox.nvim - Attention-first control surface for monitoring and routing persistent Herdr coding agents.
@@ -234,6 +234,7 @@ drumandbytes/dbt-lens.nvim - https://github.com/drumandbytes/dbt-lens.nvim - Run
 alessandropietrobelli/dotnet-tree.nvim - https://github.com/alessandropietrobelli/dotnet-tree.nvim - A `.NET` solution explorer as a neo-tree source, showing solution folders, projects, project references and package versions, with support for many `dotnet` actions.
 alessandropietrobelli/dotnet-counters.nvim - https://github.com/alessandropietrobelli/dotnet-counters.nvim - Live .NET runtime metrics (CPU, memory, GC, exceptions, HTTP latency) drawn as graphs in a side panel that opens with `nvim-dap` debug sessions.
 anirbanchakraborty-dev/swara - https://github.com/anirbanchakraborty-dev/swara - LilyPond support with its own Tree-sitter grammar and LSP server.
+eddygarcas/zig-did-you-mean.nvim - https://github.com/eddygarcas/zig-did-you-mean.nvim - Learn Zig as you write it.
 romus204/go-tagger.nvim - https://github.com/romus204/go-tagger.nvim - A lightweight plugin to manage struct field tags in Go files.
 ray-x/go.nvim - https://github.com/ray-x/go.nvim - Golang plugin based on LSP and Tree-sitter.
 crusj/structrue-go.nvim - https://github.com/crusj/structrue-go.nvim - A better structured display of Golang symbols information.
@@ -306,6 +307,7 @@ itsfernn/vimtex-follow - https://github.com/itsfernn/vimtex-follow - Adds a togg
 ywsrock/nvim-md-preview - https://github.com/ywsrock/nvim-md-preview - Markdown preview in your browser with two-way cursor sync, Mermaid and KaTeX support, and PDF/DOCX/HTML/EPUB export.
 Kepler2024/iterm-preview.nvim - https://github.com/Kepler2024/iterm-preview.nvim - Route `markdown-preview.nvim` live previews into an iTerm2 browser split pane instead of an external browser window, with scroll sync.
 ice345/markdown-table-wrap.nvim - https://github.com/ice345/markdown-table-wrap.nvim - Render wide Markdown tables with wrapped cells in full-document, inline, or floating views, without rewriting the source.
+WINSDK/leaf-md.nvim - https://github.com/WINSDK/leaf-md.nvim - Terminal Markdown reader following the style from `leaf`, with block-letter headings, math formulas, Mermaid diagrams, and images through the kitty graphics protocol.
 assetfeed/assetfeed.nvim - https://github.com/assetfeed/assetfeed.nvim - Check selected lines or a buffer for AI writing and mark the flagged paragraphs as diagnostics.
 potamides/pantran.nvim - https://github.com/potamides/pantran.nvim - Translate your text with an interactive translation window.
 niuiic/translate.nvim - https://github.com/niuiic/translate.nvim - Invoke any translation engine via shell command.
@@ -318,6 +320,7 @@ acidsugarx/babel.nvim - https://github.com/acidsugarx/babel.nvim - Translate tex
 noir4y/comment-translate.nvim - https://github.com/noir4y/comment-translate.nvim - Translate code comments and strings using online as well as local LLMs or external translators.
 Imngzx/jisho.nvim - https://github.com/Imngzx/jisho.nvim - Japanese dictionary, powered by `jisho.org`.
 refine-sh/refine.nvim - https://github.com/refine-sh/refine.nvim - Grammar and fluency checks with a local LLM, powered by the `Refine` app for macOS.
+cxwx/cxrefine.nvim - https://github.com/cxwx/cxrefine.nvim - Grammar and fluency checks with your own OpenAI-compatible endpoint, a free alternative to the `Refine` app.
 nvim-treesitter/nvim-treesitter - https://github.com/nvim-treesitter/nvim-treesitter - Tree-sitter configurations and abstraction layer.
 romus204/tree-sitter-manager.nvim - https://github.com/romus204/tree-sitter-manager.nvim - A lightweight Tree-sitter parser manager for Neovim 0.12+.
 nvim-treesitter/nvim-treesitter-textobjects - https://github.com/nvim-treesitter/nvim-treesitter-textobjects - Create your own textobjects using Tree-sitter queries.
@@ -515,8 +518,8 @@ cxwx/shadowMyName.nvim - https://github.com/cxwx/shadowMyName.nvim - Redact sens
 - **_`[L/D]`_** - Has both "light" and "dark" variants.
 - **_`[Lua]`_** - Is written in Lua.
 - **_`[Fnl]`_** - Is written in Fennel.
+dusk1644/loong.nvim - https://github.com/dusk1644/loong.nvim - **_`[TS][LSP][L/D][Lua]`_** Traditional Chinese Han-style colorscheme.
 vishnupeas/patagonia.nvim - https://github.com/vishnupeas/patagonia.nvim - **_`[TS][LSP][L/D][Lua]`_** Purple colorscheme with gold accents, with a matching lualine theme.
-pyman666/loong.nvim - https://github.com/pyman666/loong.nvim - **_`[TS][LSP][L/D][Lua]`_** Traditional Chinese Han-style colorscheme.
 alibi85/blade-runner.nvim - https://github.com/alibi85/blade-runner.nvim - **_`[TS][LSP][Lua]`_** Neon-noir dark colorscheme with optional selective bloom shaders.
 ello-lithuania/steadfast.nvim - https://github.com/ello-lithuania/steadfast.nvim - **_`[TS][LSP][Lua]`_** Four light colorschemes with warm paper backgrounds and one accent colour each, with every text colour at WCAG AA contrast.
 ryanjayleyva/kasumi.nvim - https://github.com/ryanjayleyva/kasumi.nvim - **_`[TS][LSP][Lua]`_** Muted dark colorscheme of dusty pinks, sages and greys, with matching themes for Ghostty, WezTerm, tmux and Zsh.
@@ -900,6 +903,7 @@ ChrisGVE/docshelf.nvim - https://github.com/ChrisGVE/docshelf.nvim - Offline API
 alexcloudstar/cheatsheet.nvim - https://github.com/alexcloudstar/cheatsheet.nvim - Telescope cheatsheet for your keybindings; look up a key by task or keyword and add your own keys.
 leblocks/treetags.nvim - https://github.com/leblocks/treetags.nvim - Fast, Tree-sitter-based code tags and symbol navigation.
 tariksucu/converter-studio.nvim - https://github.com/tariksucu/converter-studio.nvim - Convert the current file to another format with your locally installed tools or through the Converter Studio desktop app or cloud.
+UniRate-API/unirate.nvim - https://github.com/UniRate-API/unirate.nvim - Convert currencies and look up live exchange rates, or replace the number under the cursor with its converted amount, using the [UniRate API](https://unirateapi.com).
 VidocqH/data-viewer.nvim - https://github.com/VidocqH/data-viewer.nvim - Provide a simple table view to inspect data files such as `csv`, `tsv`.
 theKnightsOfRohan/csvlens.nvim - https://github.com/theKnightsOfRohan/csvlens.nvim - A port of [YS-L/csvlens](https://github.com/YS-L/csvlens), for easy previewing of tabular data.
 emmanueltouzery/decisive.nvim - https://github.com/emmanueltouzery/decisive.nvim - View and edit CSV files with ease and speed.
@@ -981,6 +985,7 @@ quolpr/quicktest.nvim - https://github.com/quolpr/quicktest.nvim - Run your test
 zkucekovic/tdd.nvim - https://github.com/zkucekovic/tdd.nvim - Opens or creates the matching PHPUnit test file for a given class, based on PSR-4 namespace mappings.
 nvim-neotest/neotest-jest - https://github.com/nvim-neotest/neotest-jest - Neotest adapter for running Jest tests.
 MisanthropicBit/neotest-busted - https://github.com/MisanthropicBit/neotest-busted - Neotest adapter for running busted tests using your editor as a Lua interpreter.
+ajmal-amirzad/neotest-kotlin - https://github.com/ajmal-amirzad/neotest-kotlin - Neotest adapter for running and debugging Kotlin's Kotest, kotlin.test and JUnit tests in Gradle and Maven projects.
 mr-u0b0dy/crazy-coverage.nvim - https://github.com/mr-u0b0dy/crazy-coverage.nvim - Display code coverage.
 nghiant03/jove.nvim - https://github.com/nghiant03/jove.nvim - Edit Jupyter notebooks as native buffers with LSP integration, rich inline outputs and interactive component rendering.
 wurli/jet.nvim - https://github.com/wurli/jet.nvim - A LSP-enabled, extensible Jupyter client that just works.
@@ -1025,6 +1030,7 @@ pewpewnor/dove.nvim - https://github.com/pewpewnor/dove.nvim - Define and execut
 trimclain/builder.nvim - https://github.com/trimclain/builder.nvim - Build and run files with configurable commands and output in split or floating windows, inspired by Sublime Text's build system.
 cxwx/rslime.nvim - https://github.com/cxwx/rslime.nvim - Slime-style REPL for the CERN ROOT C++ interpreter (Cling); send `// %%` cells to `root -l`, with kernel restart, `.undo`, and `THttpServer` inspection.
 GeorgeKiritsis/folio.nvim - https://github.com/GeorgeKiritsis/folio.nvim - Edit Jupyter notebooks with Vim motions, and run cells on a Jupyter kernel.
+MarDSoul/sh-runner.nvim - https://github.com/MarDSoul/sh-runner.nvim - Run code blocks from `.norg` and `.md` files via custom shell scripts.
 saghen/blink.lib - https://github.com/saghen/blink.lib - Generic utilities for all other `blink.*` plugins.
 folke/lazydev.nvim - https://github.com/folke/lazydev.nvim - Faster LuaLS setup.
 lumen-oss/luarocks-tag-release - https://github.com/lumen-oss/luarocks-tag-release - A GitHub action that publishes your plugins to LuaRocks.
@@ -1136,7 +1142,6 @@ HawkinsT/pathfinder.nvim - https://github.com/HawkinsT/pathfinder.nvim - Enhance
 nolleh/warp.nvim - https://github.com/nolleh/warp.nvim - Jump based on labels to file paths, URLs, and Markdown links from any buffer.
 tris203/precognition.nvim - https://github.com/tris203/precognition.nvim - Precognition uses virtual text and gutter signs to show available motions.
 smoka7/hop.nvim - https://github.com/smoka7/hop.nvim - Hop is an EasyMotion-like plugin allowing you to jump anywhere in a document with as few keystrokes as possible.
-ggandor/lightspeed.nvim - https://github.com/ggandor/lightspeed.nvim - A Sneak-like plugin offering unparalleled navigation speed via ahead-of-time displayed labels, that eliminate the pause between entering the search pattern and selecting the target.
 ggandor/leap.nvim - https://github.com/ggandor/leap.nvim - A refined successor of Lightspeed, aiming to establish a widely accepted standard interface extension for moving around in Vim-like editors.
 ggandor/flit.nvim - https://github.com/ggandor/flit.nvim - Enhanced f/t motions for Leap.
 ggandor/leap-spooky.nvim - https://github.com/ggandor/leap-spooky.nvim - Spooky (Leap) actions at a distance.
