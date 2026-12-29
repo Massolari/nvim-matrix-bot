@@ -518,6 +518,7 @@ cxwx/shadowMyName.nvim - https://github.com/cxwx/shadowMyName.nvim - Redact sens
 - **_`[L/D]`_** - Has both "light" and "dark" variants.
 - **_`[Lua]`_** - Is written in Lua.
 - **_`[Fnl]`_** - Is written in Fennel.
+vague-theme/vague.nvim - https://github.com/vague-theme/vague.nvim - **_`[TS][LSP][Lua]`_** Dark, pastel (yet vivid), low-contrast colorscheme.
 dusk1644/loong.nvim - https://github.com/dusk1644/loong.nvim - **_`[TS][LSP][L/D][Lua]`_** Traditional Chinese Han-style colorscheme.
 vishnupeas/patagonia.nvim - https://github.com/vishnupeas/patagonia.nvim - **_`[TS][LSP][L/D][Lua]`_** Purple colorscheme with gold accents, with a matching lualine theme.
 alibi85/blade-runner.nvim - https://github.com/alibi85/blade-runner.nvim - **_`[TS][LSP][Lua]`_** Neon-noir dark colorscheme with optional selective bloom shaders.
@@ -1387,6 +1388,7 @@ uhs-robert/sshfs.nvim - https://github.com/uhs-robert/sshfs.nvim - Mount remote 
 nosduco/remote-sshfs.nvim - https://github.com/nosduco/remote-sshfs.nvim - Explore, edit, and develop on a remote machine via SSHFS.
 azratul/live-share.nvim - https://github.com/azratul/live-share.nvim - Provides remote collaboration capabilities from anywhere, making it ideal for pair-programming scenarios.
 bradley101/nvim-remote-ssh - https://github.com/bradley101/nvim-remote-ssh - Work on a remote machine, similar to VSCode's "Remote-SSH" plugin.
+digi-lab-io/neovim-coder - https://github.com/digi-lab-io/neovim-coder - Open a [Coder](https://coder.com) workspace: downloads the CLI, starts the workspace, and registers it as an SSH host.
 hat0uma/prelive.nvim - https://github.com/hat0uma/prelive.nvim - A simple luv-based development server with live reloading.
 hat0uma/doxygen-previewer.nvim - https://github.com/hat0uma/doxygen-previewer.nvim - Live previewing of Doxygen documentation.
 brianhuster/live-preview.nvim - https://github.com/brianhuster/live-preview.nvim - Live preview HTML, Markdown and Asciidoc in the browser.
