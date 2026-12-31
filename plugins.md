@@ -189,6 +189,7 @@ mathiasbrito/aineo - https://github.com/mathiasbrito/aineo - A workspace for Cla
 folke/sidekick.nvim - https://github.com/folke/sidekick.nvim - AI sidekick with Copilot Next Edit Suggestions and an integrated terminal for AI CLI tools.
 drealform/contrepoint.nvim - https://github.com/drealform/contrepoint.nvim - Apply AI-generated code from the Contrepoint app one change at a time, so you understand and decide what lands.
 akyTheDev/iz.nvim - https://github.com/akyTheDev/iz.nvim - Review loop for AI coding agents: stage hunks to approve them, send line comments to the agent, and check its replies in the diff.
+schleg/agent-send.nvim - https://github.com/schleg/agent-send.nvim - Send code, file paths and LSP diagnostics to an AI agent CLI in a tmux pane or Rex block.
 alessio-vivaldelli/java-creator-nvim - https://github.com/alessio-vivaldelli/java-creator-nvim - Interactive Java file creator with automatic package detection, supporting classes, interfaces, enums, records and abstract classes.
 Julian/lean.nvim - https://github.com/Julian/lean.nvim - Support for the [Lean Theorem Prover](https://leanprover.github.io/).
 nvim-flutter/flutter-tools.nvim - https://github.com/nvim-flutter/flutter-tools.nvim - Build Flutter and Dart applications using the native LSP.
@@ -746,6 +747,7 @@ Mr-LLLLL/lualine-ext.nvim - https://github.com/Mr-LLLLL/lualine-ext.nvim - Show 
 mikesmithgh/git-prompt-string-lualine.nvim - https://github.com/mikesmithgh/git-prompt-string-lualine.nvim - Add git-prompt-string to your statusline.
 sschleemilch/slimline.nvim - https://github.com/sschleemilch/slimline.nvim - A slim, minimal and opinionated Lua statusline.
 tajirhas9/muslim.nvim - https://github.com/tajirhas9/muslim.nvim - Get prayer times and useful islamic essentials in your statusline.
+lesnik2u/herald.nvim - https://github.com/lesnik2u/herald.nvim - Floating label with the file name, icon, Git branch and diagnostics in the corner of every window.
 romgrk/barbar.nvim - https://github.com/romgrk/barbar.nvim - A tabline with re-orderable, auto-sizing, clickable tabs, icons, nice highlighting, sort-by commands and a magic jump-to-buffer mode.
 akinsho/bufferline.nvim - https://github.com/akinsho/bufferline.nvim - A snazzy bufferline built using Lua.
 crispgm/nvim-tabline - https://github.com/crispgm/nvim-tabline - A port of `tabline.vim` written in Lua.
@@ -999,6 +1001,7 @@ EthanJWright/vs-tasks.nvim - https://github.com/EthanJWright/vs-tasks.nvim - Run
 stevearc/overseer.nvim - https://github.com/stevearc/overseer.nvim - A task runner and job management plugin.
 desdic/greyjoy.nvim - https://github.com/desdic/greyjoy.nvim - A modular task runner for Makefiles, VSCode tasks, kitchen etc.
 Shatur/neovim-tasks - https://github.com/Shatur/neovim-tasks - A stateful task manager focused on integration with build systems.
+cxwx/cxbuild.nvim - https://github.com/cxwx/cxbuild.nvim - Detect the build system of a project and route your build keys to it through a single free-form dispatch, with per-project pinning.
 krady21/compiler-explorer.nvim - https://github.com/krady21/compiler-explorer.nvim - Asynchronous compilation using the [compiler-explorer](https://godbolt.org/) REST API.
 hadishahpuri/nvimlaunch - https://github.com/hadishahpuri/nvimlaunch - Define, run, and manage project-specific commands.
 milanglacier/yarepl.nvim - https://github.com/milanglacier/yarepl.nvim - Yet Another REPL, flexible, supporting multiple paradigms to interact with REPLs, and native dot repeat without other dependencies.
@@ -1032,6 +1035,7 @@ trimclain/builder.nvim - https://github.com/trimclain/builder.nvim - Build and r
 cxwx/rslime.nvim - https://github.com/cxwx/rslime.nvim - Slime-style REPL for the CERN ROOT C++ interpreter (Cling); send `// %%` cells to `root -l`, with kernel restart, `.undo`, and `THttpServer` inspection.
 GeorgeKiritsis/folio.nvim - https://github.com/GeorgeKiritsis/folio.nvim - Edit Jupyter notebooks with Vim motions, and run cells on a Jupyter kernel.
 MarDSoul/sh-runner.nvim - https://github.com/MarDSoul/sh-runner.nvim - Run code blocks from `.norg` and `.md` files via custom shell scripts.
+aekn/shout - https://github.com/aekn/shout - An asynchronous shell command runner.
 saghen/blink.lib - https://github.com/saghen/blink.lib - Generic utilities for all other `blink.*` plugins.
 folke/lazydev.nvim - https://github.com/folke/lazydev.nvim - Faster LuaLS setup.
 lumen-oss/luarocks-tag-release - https://github.com/lumen-oss/luarocks-tag-release - A GitHub action that publishes your plugins to LuaRocks.
